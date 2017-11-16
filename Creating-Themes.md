@@ -31,18 +31,18 @@ This template contains the structure for all other pages in the software.
 
 Available in `forum`, `members`, `page`. LayerBB 1.0.0 and newer.
 
-        @if ($LAYER->data['facebook_authenticate'] == "1")
-        <a href="%facebook_login_url%" class="btn btn-info btn-sm"><i class="fa fa-facebook"></i> Sign In with Facebook</a>
-        @endif
+    @if ($LAYER->data['facebook_authenticate'] == "1")
+    <a href="%facebook_login_url%" class="btn btn-info btn-sm"><i class="fa fa-facebook"></i> Sign In with Facebook</a>
+    @endif
 # Check if user is logged in.
 
-Available in > forum, > members, > page. LayerBB 1.0.0 and newer.
+Available in `forum`, `members`, `page`. LayerBB 1.0.0 and newer.
 
-`@if ($LAYER->sess->isLogged)`
-`Contents here for users who are logged in.`
-`@else`
-`Contents here for users who are not logged in.`
-`@endif`
+    @if ($LAYER->sess->isLogged)
+        Contents here for users who are logged in.
+    @else
+        Contents here for users who are not logged in.
+    @endif
 # User Navigation
 
 User have to be logged in or it will return an error. Available in > forum, > members, > page. LayerBB 1.0.0 and newer.
