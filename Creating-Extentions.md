@@ -8,6 +8,7 @@ To create an extension, you have to have these 2 files.
 
 * setup.php
 * manifest.php
+
 **setup.php**
 
 This file contains the data to install and uninstall your extension.
