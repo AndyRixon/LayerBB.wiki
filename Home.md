@@ -1,4 +1,18 @@
-# LayerBB Documentation
-Welcome to LayerBB Documentation, you will find all sorts of documentation articles here that will help you customise and setup LayerBB.
+Welcome to the LayerBB wiki! If your question(s) are not answered here, please do seek help from our [forum](https://forum.layerbb.com/forum.php).
 
-Simply choose one of the pages to the right to get started.
+This Wiki will be separated into 4 different categories for developers to easily find what they are looking for.
+
+## Theme Repository
+**COMING SOON**
+
+## Admin
+Documentations related to the admin control panel.
+
+## API
+Documentations for developers to look into how to use features and functions inside of LayerBB.
+
+## Resource
+Documentations for developers and designers on how to extend the use of LayerBB.
+
+## Guide
+Guidelines in case of any errors happening on your production site and others.
