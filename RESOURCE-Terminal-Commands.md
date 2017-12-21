@@ -1,4 +1,4 @@
-**Available in LayerBB 1.1.0 and newer.**
+**Available in LayerBB 1.0.0 and newer.**
 
 The terminal can be located in the Administration Panel.
 ### Available Commands
@@ -7,7 +7,7 @@ The terminal can be located in the Administration Panel.
 * **unban** [username]
 
 # Creating a command.
-Commands that can be ran in the terminal are located in `/applications/terminal` or bundle it with an [extension](https://github.com/Codetana/Iko/wiki/Extensions) and include it in `manifest.php`.
+Commands that can be ran in the terminal are located in `/applications/terminal` or bundle it with an [extension](https://github.com/InfernoGroupUK/LayerBB/wiki/RESOURCE-Extensions) and include it in `manifest.php`.
 Create a file of any name there. And the example contents are located below.
 ```php
 <?php
