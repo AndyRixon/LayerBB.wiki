@@ -2,9 +2,6 @@ Welcome to the LayerBB wiki! If your question(s) are not answered here, please d
 
 This Wiki will be separated into 4 different categories for developers to easily find what they are looking for.
 
-## Theme Repository
-**COMING SOON**
-
 ## Admin
 Documentations related to the admin control panel.
 

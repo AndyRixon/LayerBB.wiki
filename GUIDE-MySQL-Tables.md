@@ -1,0 +1,24 @@
+Here are the core tables that is used in all aspects of LayerBB.
+* layerbb_countries
+* layerbb_extensions
+* layerbb_forum_category
+* layerbb_forum_node
+* layerbb_forum_posts
+* layerbb_generic
+* layerbb_labels
+* layerbb_messages
+* layerbb_notifications
+* layerbb_password_reset_requests
+* layerbb_permissions
+* layerbb_poll
+* layerbb_poll_answers
+* layerbb_poll_votes
+* layerbb_reports
+* layerbb_sessions
+* layerbb_terminal
+* layerbb_themes
+* layerbb_thread_tracking
+* layerbb_usergroups
+* layerbb_users
+* layerbb_user_comments
+* layerbb_user_visitors
