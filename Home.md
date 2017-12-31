@@ -5,6 +5,9 @@ This Wiki will be separated into 4 different categories for developers to easily
 ## Admin
 Documentations related to the admin control panel.
 
+## Theme Repository
+LayerBB has an official thread, dedicated to themes built just for LayerBB. You can check it out [here](https://forum.layerbb.com/node.php/theme_support.10).
+
 ## API
 Documentations for developers to look into how to use features and functions inside of LayerBB.
 
