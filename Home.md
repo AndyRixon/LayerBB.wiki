@@ -1,6 +1,6 @@
 Welcome to the LayerBB wiki! If your question(s) are not answered here, please do seek help from our [forum](https://forum.layerbb.com/forum.php).
 
-This Wiki will be separated into 4 different categories for developers to easily find what they are looking for.
+This Wiki will be separated into 5 different categories for developers to easily find what they are looking for.
 
 ## Admin
 Documentations related to the admin control panel.
