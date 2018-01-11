@@ -27,7 +27,9 @@ If your application needs additional tables in the database, you can easily add 
 ```php
 $MYSQL->query("sql query here");
 ```
-You will need to add this at around line 44 (Above the echo for successful installation). You will also need to add this to the uninstall section, but obviously removing the table instead.
+You will need to add this at around line 44 (Above the echo for successful installation).
+
+You will also need to add this to the uninstall section, but obviously removing the table instead.
 
 ### example.php
 This is the public facing page, this is where you will be able to display content to your members.
