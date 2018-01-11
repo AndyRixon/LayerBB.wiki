@@ -40,6 +40,8 @@ Just make sure that your code is within the if statement for `$app['0']['active'
 ### The example_app folder within `applications/apps/`
 This is where you would put other files for your application, for example a functions/classes file
 
+This folder will need to be named the same as your APP_ID
+
 ### Having an AdminCP Settings page
 If you will like to have a page within the AdminCP, follow the wiki page for [Creating AdminCP Pages](https://github.com/AndyRixon/LayerBB/wiki/GUIDE---Creating-AdminCP-Pages)
 
