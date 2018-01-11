@@ -40,5 +40,7 @@ This is where you would put other files for your application, for example a func
 
 ### Having an AdminCP Settings page
 If you will like to have a page within the AdminCP, follow the wiki page for [Creating AdminCP Pages](https://github.com/AndyRixon/LayerBB/wiki/GUIDE---Creating-AdminCP-Pages)
+
 The filename would need to be your APP_ID
+
 **You do not need to do Add links to navigation.**
