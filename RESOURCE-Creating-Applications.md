@@ -1,8 +1,5 @@
 For any help, you can visit our forum [here](https://www.layerbb.com).
 
-## Important Note
-Our new applications sytem is still being finalised, the general idea of how it works and use has been implimented, but in terms of installation of applications, this may change while we are still in Release Candidates.
-
 If you have any suggestions for this system, please go to our [suggestions](https://forum.layerbb.com/node.php/feature_suggestions.11) forum.
 
 ## Getting Started
@@ -14,6 +11,8 @@ Want to get started on creating applications for LayerBB, adding more features t
 This is the file that will allow you to install and install your application, of course though, you will need to rename the example part. (Good practice is to rename it to yourappidhere_install.php)
 ```php
 define('APP_TITLE', 'Example Application'); // Your application title
+define('APP_AUTHOR', 'Your Name'); // Your name
+define('APP_VERSION', '1.0.0'); // Your application version
 define('APP_W_URL', '1'); // Do you want a link to show on the navbar (1 = Yes | 0 = No)
 define('APP_URL', 'example.php'); // The filename for the application url (Leave blank if APP_W_URL is 0)
 define('APP_INSTALL_URL', 'example_install.php'); // The filename for the installation script
