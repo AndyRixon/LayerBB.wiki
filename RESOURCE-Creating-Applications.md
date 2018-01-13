@@ -1,5 +1,10 @@
 For any help, you can visit our forum [here](https://www.layerbb.com).
 
+## Important Note
+Our new applications sytem is still being finalised, the general idea of how it works and use has been implimented, but in terms of installation of applications, this may change while we are still in Release Candidates.
+
+If you have any suggestions for this system, please go to our [suggestions](https://forum.layerbb.com/node.php/feature_suggestions.11) forum.
+
 ## Getting Started
 Want to get started on creating applications for LayerBB, adding more features to an already feature rich software, to get started even quicker you can download this Example Application and then further down this page we will detail what each file is for.
 
