@@ -5,7 +5,7 @@ If you have any suggestions for this system, please go to our [suggestions](http
 ## Getting Started
 Want to get started on creating applications for LayerBB, adding more features to an already feature rich software, to get started even quicker you can download this Example Application and then further down this page we will detail what each file is for.
 
-[Download the Example Application](https://layerbb.com/downloads/apps/example_app.zip)
+[Download the Example Application](https://forum.layerbb.com/downloads.php?view=file&id=11)
 
 ### example_install.php
 This is the file that will allow you to install and install your application, of course though, you will need to rename the example part. (Good practice is to rename it to yourappidhere_install.php)
@@ -27,7 +27,7 @@ You'll see this at the top of the file, and this is where the main part of the c
 * APP_ID = This is like a simple title with no spaces, our example is example_app, this is what you could use in APP_INSTALL_URL
 * APP_DESC = This is a short description of what your application does.
 #### Adding your own SQL commands in install script
-If your application needs additional tables in the database, you can easily add these upon installation by simple adding this;
+If your application needs additional tables in the database, you can easily add these upon installation by simply adding this;
 ```php
 $MYSQL->query("sql query here");
 ```
