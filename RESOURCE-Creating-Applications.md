@@ -49,8 +49,6 @@ You would use `require_once` to include these.
 This folder will need to be named the same as your APP_ID
 
 ### Having an AdminCP Settings page
-If you will like to have a page within the AdminCP, follow the wiki page for [[Creating AdminCP Pages|GUIDE---Creating-AdminCP-Pages]]
+A page within the AdminCP can come in very handy when it comes to managing your application, this will allow you and who ever else installs your application to change settings and more.
 
-The filename would need to be your APP_ID
-
-**You do not need to do Add links to navigation.**
+This file will need to be the same as your APP_ID.
